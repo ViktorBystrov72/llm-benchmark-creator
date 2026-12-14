@@ -1,0 +1,45 @@
+{
+  "ticks": [
+    10000,
+    40000,
+    70000,
+    100000
+  ],
+  "maxMs": 4,
+  "targets": [
+    {
+      "uid": "batch",
+      "kind": "Application",
+      "first": 0,
+      "last": 3,
+      "enabled": true,
+      "generations": {
+        "driver": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "executors": []
+      }
+    }
+  ],
+  "replay": [
+    {
+      "min": 1,
+      "max": 4,
+      "from": 0,
+      "to": 3
+    },
+    {
+      "min": 1,
+      "max": 4,
+      "from": 0,
+      "to": 3
+    }
+  ]
+}

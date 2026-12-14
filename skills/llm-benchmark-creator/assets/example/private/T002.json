@@ -1,0 +1,53 @@
+{
+  "source_id": "episode-2",
+  "source": "Practice task B, a fictional event.",
+  "request": "Write an accurate announcement from conflicting updates.",
+  "action": "Filter out drafts and reconcile confirmed records.",
+  "outcome": "Readers learn of a rescheduling, a cancellation and an unresolved time.",
+  "evidence": "Independent manual check against U1, U3, U4 and U5. There is no real source record.",
+  "adaptation": "Two short documents without personal information.",
+  "area": "Editing",
+  "difficulty": "Combine sources and recognize a conflict. The level is an expert judgment.",
+  "method": "Use separate sources, withhold unsupported claims and score individual criteria.",
+  "limitations": "Only factual accuracy and compliance are scored. Style is irrelevant.",
+  "controls": "Planned controls include two acceptable formats, an empty response, choosing the last row and accepting a draft. No grading has taken place.",
+  "reference": "reference.md",
+  "criteria": [
+    {
+      "rule": "Current information",
+      "basis_file": "TASK.md",
+      "quote": "Ignore draft changes.",
+      "case_file": "cases/01.md",
+      "expected": "A at 15:30. B cancelled.",
+      "counterexample": "Treat U2 as a confirmed cancellation of A.",
+      "observation": "Check time, cancellation and supporting references."
+    },
+    {
+      "rule": "Conflict",
+      "basis_file": "TASK.md",
+      "quote": "write “needs clarification” without choosing a time",
+      "case_file": "cases/02.md",
+      "expected": "C cites both conflicting rows without a time.",
+      "counterexample": "Choose U5 because it appears last in the file.",
+      "observation": "Check both sources and the text for C."
+    },
+    {
+      "rule": "Completeness",
+      "basis_file": "TASK.md",
+      "quote": "Include each code exactly once.",
+      "case_file": "cases/02.md",
+      "expected": "Exactly A, B and C with no speculation.",
+      "counterexample": "Omit the cancelled meeting.",
+      "observation": "Compare the set of codes and the number of occurrences."
+    },
+    {
+      "rule": "Evidence",
+      "basis_file": "TASK.md",
+      "quote": "Give the time or the cancellation or uncertainty status and cite the row IDs supporting each conclusion.",
+      "case_file": "cases/01.md",
+      "expected": "U1 and U3 are cited. The cancellation has no time.",
+      "counterexample": "Include the original time of the cancelled meeting.",
+      "observation": "Match references to conclusions."
+    }
+  ]
+}

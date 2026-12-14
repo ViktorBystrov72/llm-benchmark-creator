@@ -1,0 +1,158 @@
+{
+  "removed": [
+    "DELETE /legacy"
+  ],
+  "breaking": [
+    "POST /submit request"
+  ],
+  "single": [
+    "POST /submit request"
+  ],
+  "count": 1,
+  "size": "1",
+  "variants": 1,
+  "suites": [
+    [
+      {
+        "root": 0,
+        "catches": [
+          "POST /submit request"
+        ]
+      }
+    ],
+    null,
+    [
+      {
+        "root": 0,
+        "catches": [
+          "POST /submit request"
+        ]
+      }
+    ]
+  ],
+  "nodes": [
+    [
+      0
+    ]
+  ],
+  "clients": {
+    "segments": [
+      {
+        "code": "0",
+        "builds": "2",
+        "sample": [
+          "00",
+          "01",
+          null,
+          null
+        ]
+      },
+      {
+        "code": "1",
+        "builds": "2",
+        "sample": [
+          "10",
+          "11",
+          null,
+          null
+        ]
+      }
+    ],
+    "visible": [
+      {
+        "codes": [
+          "0",
+          "1"
+        ],
+        "clients": "2",
+        "first": "0"
+      }
+    ],
+    "switches": [
+      [
+        {
+          "off": "0",
+          "on": "1",
+          "pairs": "2",
+          "first": "00"
+        }
+      ],
+      []
+    ]
+  },
+  "contract": {
+    "groups": [
+      {
+        "cost": 1,
+        "calls": "1",
+        "visible": "2",
+        "builds": "4",
+        "variants": 3,
+        "sample": [
+          {
+            "public": "0",
+            "variants": 1,
+            "tree": 2
+          },
+          {
+            "public": "0",
+            "variants": 1,
+            "tree": null
+          },
+          {
+            "public": "1",
+            "variants": 2,
+            "tree": 2
+          },
+          {
+            "public": "1",
+            "variants": 2,
+            "tree": 3
+          },
+          {
+            "public": "1",
+            "variants": 2,
+            "tree": null
+          },
+          null
+        ]
+      }
+    ],
+    "nodes": [
+      [
+        -1,
+        "0"
+      ],
+      [
+        -1,
+        "1"
+      ],
+      [
+        0,
+        [
+          [
+            "0",
+            0
+          ],
+          [
+            "1",
+            1
+          ]
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            "0",
+            0
+          ],
+          [
+            "1",
+            1
+          ]
+        ]
+      ]
+    ]
+  }
+}

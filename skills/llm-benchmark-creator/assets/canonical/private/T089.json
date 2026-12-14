@@ -1,0 +1,44 @@
+{
+  "action": "Reconstruct revisions for each call, enforce ordering constraints, optimize sensor modes and replay updates transactionally.",
+  "adaptation": "A newly serialized database contains only small synthetic tables. All node names, readings, events and prices are fictional.",
+  "area": "Storage reconciliation and audit",
+  "controls": "The starter fails the original checks and the variation. A trusted implementation passed both locally. No participant scores are included.",
+  "criteria": [
+    {
+      "basis_file": "METERS.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Treating the forbidden pair as free leaves the incompatible all-zero assignment.",
+      "expected": "The optimum costs 1, with six alternatives and pod set to 1 in the chosen vector.",
+      "observation": "Check cost, modes, ways and order.",
+      "quote": "A null entry forbids that combination.",
+      "rule": "Global link constraint"
+    },
+    {
+      "basis_file": "METERS.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Conditioning only the globally cheapest histories gives the wrong fixed-mode answers.",
+      "expected": "Each mode 3 is null. For metrics, mode 2 yields [3, 6].",
+      "observation": "Compare every pinned row.",
+      "quote": "keep every other constraint in force, including the quota.",
+      "rule": "Conditional optima"
+    },
+    {
+      "basis_file": "CONTRACT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "A redundant second-pass update keeps final sizes correct but adds an event.",
+      "expected": "Exactly four first-pass updates affect q, n, m and n in order.",
+      "observation": "Check the event stream and all fields of the final state.",
+      "quote": "Replaying the entire history a second time must produce no writes.",
+      "rule": "Observable effects"
+    }
+  ],
+  "difficulty": "The proof has to agree with actual writes. Counts, costs under fixed choices and idempotence can fail independently of the final size.",
+  "evidence": "See the shipped example outputs, the worked reasoning in judge/reference.md and the independent variation in judge/cases/expected.json.",
+  "limitations": "Public teaching material with synthetic inputs. These cases cannot establish general correctness or measured difficulty.",
+  "method": "Run the handout checks in isolation. For the variation, compare one saved JSON result against judge/cases/expected.json using the published rules.",
+  "outcome": "The certificate accounts for all optimal histories. The event log and final state show the precise effects of both passes.",
+  "reference": "reference.md",
+  "request": "Apply only necessary increases and explain the cheapest histories consistent with all readings.",
+  "source": "Sanitized teaching edition of task 89. The original source record is omitted.",
+  "source_id": "lesson-T089"
+}

@@ -1,0 +1,7 @@
+{
+  "optional_helpers": "src/*.py and nested Python helpers",
+  "targets": [
+    "src/worker.py",
+    "src/auditor.py"
+  ]
+}

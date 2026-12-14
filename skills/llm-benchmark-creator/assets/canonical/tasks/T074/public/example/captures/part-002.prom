@@ -1,0 +1,9 @@
+# TYPE spark_task_ms histogram
+spark_task_ms_bucket{uid = "batch", worker = "0", replica = "r0", le = "+Inf"} 1	40000
+spark_task_ms_count{uid = "batch", worker = "0", replica = "r0"} 1	40000
+spark_task_ms_bucket{uid = "batch", worker = "0", replica = "r0", le = "2"} 1	40000
+spark_task_ms_bucket{uid = "batch", worker = "0", replica = "r0", le = "1"} 1	40000
+spark_up 1
+spark_task_ms_sum{uid = "batch", worker = "0", replica = "r0"} 1	40000
+spark_task_ms_bucket{uid = "batch", worker = "0", replica = "r0", le = "3"} 1	40000
+spark_task_ms_bucket{uid = "batch", worker = "0", replica = "r0", le = "0"} 0	40000

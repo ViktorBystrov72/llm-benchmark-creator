@@ -1,0 +1,21 @@
+{
+  "purpose": "demo",
+  "protocol": "Practice with fictional grades only. Full credit requires every rule to pass. Report missing observations separately.",
+  "seed": "exercise",
+  "marks": [
+    40,
+    90
+  ],
+  "systems": [
+    {
+      "id": "A",
+      "profile": "Fictional participant A",
+      "repeats": 2
+    },
+    {
+      "id": "B",
+      "profile": "Fictional participant B",
+      "repeats": 1
+    }
+  ]
+}

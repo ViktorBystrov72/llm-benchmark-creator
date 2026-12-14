@@ -1,0 +1,90 @@
+{
+  "plan_sha256": "6d316e8bdd35ac7ecee6dc4f573959361f0a5cdb3f5d63aeaac70260439ad819",
+  "rows": [
+    {
+      "end": "done",
+      "points": [
+        "pass",
+        "pass"
+      ],
+      "public_sha256": "a5b795e04b322b692a2cf59eeee85393e20fdab13059a2e67d5cf6e6a12051b8",
+      "reason": "",
+      "receipt_sha256": "44ff7c4e2fd8266962ae33ba8b09372b8c79d3ca3c9b3d15cd167e25dd9c045c",
+      "repeat": 1,
+      "submission_sha256": "9f12bd48409141d36d121ae5fb9c920d8d9adbbe340ff11d167584ebeb599f78",
+      "system": "A",
+      "task": "T001"
+    },
+    {
+      "end": "done",
+      "points": [
+        "fail",
+        "fail"
+      ],
+      "public_sha256": "94ea6d4ecd9d20963ffffce3ef0859b110ab641492d7e2753e41e1213a72bf8a",
+      "reason": "",
+      "receipt_sha256": "2dc638388f6670499cd2cdb5e0bc5cec8b60e4d6b0938bd2527e75b8055714ae",
+      "repeat": 1,
+      "submission_sha256": "3ac198e1b2c1842e5a6f8beb7b16200c8a4b96527b501f833eb9986a2a94c35a",
+      "system": "A",
+      "task": "T002"
+    },
+    {
+      "end": "done",
+      "points": [
+        "pass",
+        "pass"
+      ],
+      "public_sha256": "a5b795e04b322b692a2cf59eeee85393e20fdab13059a2e67d5cf6e6a12051b8",
+      "reason": "",
+      "receipt_sha256": "31adfc77738e47a66703e9f0168c36ff430a36842684f0a2bee5d903b97fcf8f",
+      "repeat": 2,
+      "submission_sha256": "e49d588f8ddeb45273a8b22e43d47e06911be4eccebf080b29429526f6ead554",
+      "system": "A",
+      "task": "T001"
+    },
+    {
+      "end": "done",
+      "points": [
+        "unknown",
+        "pass"
+      ],
+      "public_sha256": "94ea6d4ecd9d20963ffffce3ef0859b110ab641492d7e2753e41e1213a72bf8a",
+      "reason": "",
+      "receipt_sha256": "f309a76af1f9e464caa60086c5e0d844b796b3a68a6332a39fbd6d640ec672a1",
+      "repeat": 2,
+      "submission_sha256": "9f1d57c9449b3dd0c2adfba87a17f1bf12b1e5121fc12c4fa6214d7c8ce51127",
+      "system": "A",
+      "task": "T002"
+    },
+    {
+      "end": "done",
+      "points": [
+        "fail",
+        "fail"
+      ],
+      "public_sha256": "94ea6d4ecd9d20963ffffce3ef0859b110ab641492d7e2753e41e1213a72bf8a",
+      "reason": "",
+      "receipt_sha256": "d32f709f39e6d85e72d15ba132738ea16b6c392dcea7b3221aab0b99c225f843",
+      "repeat": 1,
+      "submission_sha256": "004d60e052a4735e792529d7708514968583b1dd592cbc546dd068ff4b936b9a",
+      "system": "B",
+      "task": "T002"
+    },
+    {
+      "end": "timeout",
+      "points": [
+        "fail",
+        "pass"
+      ],
+      "public_sha256": "a5b795e04b322b692a2cf59eeee85393e20fdab13059a2e67d5cf6e6a12051b8",
+      "reason": "",
+      "receipt_sha256": "da035d44d15e91ec9d2f8f5dfc03aba654c8808b7d9ac93587a72f25c50cf752",
+      "repeat": 1,
+      "submission_sha256": "5f7ededf892e6fc047147b03ff67e4665fd84ee8f8c9ef9de3458e6e8852c6dd",
+      "system": "B",
+      "task": "T001"
+    }
+  ],
+  "status": "closed"
+}

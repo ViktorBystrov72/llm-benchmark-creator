@@ -1,0 +1,53 @@
+{
+  "instance": "demo",
+  "t": 115,
+  "max_age": 30,
+  "rows": [
+    [
+      "queries",
+      {
+        "pod": "a",
+        "instance": "demo"
+      },
+      100,
+      5
+    ],
+    [
+      "queries_total",
+      {
+        "pod": "b",
+        "instance": "demo"
+      },
+      100,
+      8
+    ],
+    [
+      "queries",
+      {
+        "pod": "c",
+        "instance": "demo"
+      },
+      104,
+      21
+    ],
+    [
+      "queries_total",
+      {
+        "instance": "demo",
+        "pod": "c"
+      },
+      107,
+      null
+    ]
+  ],
+  "rules": {
+    "submit": [
+      "queries",
+      "counter"
+    ],
+    "up": [
+      "status",
+      "gauge"
+    ]
+  }
+}

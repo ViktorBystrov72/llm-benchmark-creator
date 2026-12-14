@@ -1,0 +1,21 @@
+{
+  "levels": [
+    {
+      "count": 1,
+      "ids": [
+        "T001"
+      ],
+      "label": "Local rule"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "T002"
+      ],
+      "label": "Source reconciliation"
+    }
+  ],
+  "name": "Two practice tasks",
+  "schema": 1,
+  "version": "1.1"
+}

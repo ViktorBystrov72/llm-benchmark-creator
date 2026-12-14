@@ -1,0 +1,44 @@
+{
+  "action": "Resolve final attempts first, validate cumulative histograms and optimize the common sequence of phases.",
+  "adaptation": "A synthetic plan, relative capture paths, numbered generations and generated plain and compressed metrics replace operational traffic.",
+  "area": "Scrape coverage and p95 bounds",
+  "controls": "The starter fails the original checks and the variation. A trusted implementation passed both locally. No participant scores are included.",
+  "criteria": [
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Filtering failed attempts first allows an obsolete success and keeps [0, 1].",
+      "expected": "The earliest optimal schedule is [0, 2].",
+      "observation": "Compare the selected starts after retry 2.",
+      "quote": "select the largest attempt number **before** checking status or content.",
+      "rule": "Retry handling"
+    },
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Collapsing identical reports drops an optimal schedule.",
+      "expected": "There are two schedules. The second phase has support [[2, 3]].",
+      "observation": "Check count and support together.",
+      "quote": "Distinct start vectors count separately even when their reports are identical.",
+      "rule": "Optimal histories"
+    },
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Discarding the transition between phases loses two valid windows.",
+      "expected": "There are six windows, seven observations and no resets. Both p95 bounds are 3.",
+      "observation": "Compare the per-path and aggregate summaries.",
+      "quote": "A phase change alone does not cause a reset.",
+      "rule": "Window continuity"
+    }
+  ],
+  "difficulty": "Many histories can fit the observations. The chosen history must be reproducible, and uncertainty must reflect every optimum.",
+  "evidence": "See the shipped example outputs, the worked reasoning in judge/reference.md and the independent variation in judge/cases/expected.json.",
+  "limitations": "Public teaching material with synthetic inputs. These cases cannot establish general correctness or measured difficulty.",
+  "method": "Run the handout checks in isolation. For the variation, compare one saved JSON result against judge/cases/expected.json using the published rules.",
+  "outcome": "The report preserves the count and support of optimal schedules and distinguishes feasible delay bounds from guesses.",
+  "reference": "reference.md",
+  "request": "Recover every best shared phase schedule and exact attainable percentile bounds from incomplete captures.",
+  "source": "Sanitized teaching edition of task 74. The original source record is omitted.",
+  "source_id": "lesson-T074"
+}

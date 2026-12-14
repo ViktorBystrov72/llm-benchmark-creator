@@ -1,0 +1,8 @@
+{
+  "path": "sdk/api/body file.json",
+  "event": "detached",
+  "target_sha": "763973c17c524536c943fff59586ce80cfa59530",
+  "fetched_target": "20a53c83b62b22701934eaa78625b391396b9e9e",
+  "source_sha": "763973c17c524536c943fff59586ce80cfa59530",
+  "commit": "6c323830f16df97132814916ec35cc9c0b453f5e"
+}

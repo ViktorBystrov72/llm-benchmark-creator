@@ -1,0 +1,44 @@
+{
+  "action": "Traverse both histories, subtract the target and measure elapsed working seconds from author time.",
+  "adaptation": "Short graph labels and generated timestamps stand in for repository metadata. No repository access is required.",
+  "area": "Merge queue age",
+  "controls": "The starter fails the original checks and the variation. A trusted implementation passed both locally. No participant scores are included.",
+  "criteria": [
+    {
+      "basis_file": "QUEUE.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Including the right boundary reports the same expiry twice.",
+      "expected": "Only 81 reports 1797800401 and both a and b.",
+      "observation": "Compare the outputs for 73 and 81.",
+      "quote": "An event exactly at the right boundary belongs outside the interval.",
+      "rule": "Half-open intervals"
+    },
+    {
+      "basis_file": "QUEUE.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Choosing the largest ID across different seconds discards later run 62.",
+      "expected": "The run IDs are 73, 81, 105 and 62 in that order.",
+      "observation": "Inspect order after project filtering.",
+      "quote": "Among runs in the same second, only the highest remaining ID takes effect.",
+      "rule": "Run selection"
+    },
+    {
+      "basis_file": "QUEUE.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Reusing an earlier target hides the missing parent.",
+      "expected": "Run 105 is incomplete and has no expiry or commits.",
+      "observation": "Follow the link from z and check recovery at 62.",
+      "quote": "Never reuse a previous run's data for an `incomplete` run.",
+      "rule": "Broken ancestry"
+    }
+  ],
+  "difficulty": "Graph reachability and working time come from different records. A correct answer also depends on the ownership of a boundary instant.",
+  "evidence": "See the shipped example outputs, the worked reasoning in judge/reference.md and the independent variation in judge/cases/expected.json.",
+  "limitations": "Public teaching material with synthetic inputs. These cases cannot establish general correctness or measured difficulty.",
+  "method": "Run the handout checks in isolation. For the variation, compare one saved JSON result against judge/cases/expected.json using the published rules.",
+  "outcome": "Each selected run has its own status, first expiry and sorted list of stale commits.",
+  "reference": "reference.md",
+  "request": "Find the first stale second for each effective run using the history that run saw.",
+  "source": "Sanitized teaching edition of task 53. The original source record is omitted.",
+  "source_id": "lesson-T053"
+}

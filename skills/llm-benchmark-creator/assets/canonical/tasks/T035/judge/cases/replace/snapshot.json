@@ -1,0 +1,140 @@
+{
+  "instance": "demo",
+  "t": 100,
+  "max_age": 10,
+  "rules": {
+    "work": [
+      "tasks",
+      "counter"
+    ],
+    "idle": [
+      "idle",
+      "gauge"
+    ],
+    "absent": [
+      "latency",
+      "gauge"
+    ]
+  },
+  "rows": [
+    [
+      "tasks_total",
+      {
+        "instance": "demo",
+        "pod": "a"
+      },
+      100,
+      15
+    ],
+    [
+      "tasks",
+      {
+        "pod": "a",
+        "instance": "demo"
+      },
+      100,
+      100
+    ],
+    [
+      "tasks_total",
+      {
+        "pod": "a",
+        "instance": "demo"
+      },
+      100,
+      null
+    ],
+    [
+      "tasks_total",
+      {
+        "instance": "demo",
+        "pod": "b"
+      },
+      90,
+      2
+    ],
+    [
+      "tasks",
+      {
+        "instance": "demo",
+        "pod": "b"
+      },
+      91,
+      4
+    ],
+    [
+      "tasks",
+      {
+        "instance": "demo",
+        "pod": "a",
+        "zone": "east"
+      },
+      90,
+      7
+    ],
+    [
+      "tasks",
+      {
+        "instance": "demo",
+        "pod": "a",
+        "zone": "east"
+      },
+      89,
+      99
+    ],
+    [
+      "tasks",
+      {
+        "instance": "demo",
+        "pod": "b"
+      },
+      101,
+      200
+    ],
+    [
+      "tasks",
+      {
+        "pod": "",
+        "instance": "demo"
+      },
+      100,
+      82
+    ],
+    [
+      "idle",
+      {
+        "instance": "demo",
+        "pod": "a"
+      },
+      100,
+      0
+    ],
+    [
+      "idle_total",
+      {
+        "instance": "demo",
+        "pod": "a"
+      },
+      100,
+      6
+    ],
+    [
+      "latency_total",
+      {
+        "instance": "demo",
+        "pod": "b"
+      },
+      100,
+      5
+    ],
+    [
+      "latency",
+      {
+        "instance": "other",
+        "pod": "b"
+      },
+      100,
+      3
+    ]
+  ]
+}

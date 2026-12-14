@@ -1,0 +1,44 @@
+{
+  "action": "Resolve Git objects and compare the finite values described by the schema language. Count minimal witness sets and classify client builds before planning calls.",
+  "adaptation": "Both packs contain constructed schemas and fictional revision metadata. No project history, client inventory or live service is needed.",
+  "area": "API compatibility and diagnostic trees",
+  "controls": "The starter fails the original checks and the variation. A trusted implementation passed both locally. No participant scores are included.",
+  "criteria": [
+    {
+      "basis_file": "PACK.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Comparing the technical merge commit with itself erases the regression.",
+      "expected": "The removed operation is DELETE /legacy and the only failure is POST /submit request.",
+      "observation": "Check the compatibility report independently of the changed prices.",
+      "quote": "| merged_result | target_sha | source_sha |",
+      "rule": "Revision selection"
+    },
+    {
+      "basis_file": "CONTRACT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Deduplicating commands by their effects drops one root when both are available.",
+      "expected": "There is one group with two visible settings, four builds and three optimal trees.",
+      "observation": "Compare the group cost, calls and variants.",
+      "quote": "Identical commands at different list positions are distinct.",
+      "rule": "Optimal alternatives"
+    },
+    {
+      "basis_file": "CONTRACT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Allocating a new root for every query destroys sharing. Treating a missing tree as a missing setting loses the variant count.",
+      "expected": "The node table has four rows. Sample 5 has a null tree and sample 6 is null.",
+      "observation": "Check node indices and all six samples in order.",
+      "quote": "Structurally identical subtrees share one ID and one row.",
+      "rule": "Ranked output"
+    }
+  ],
+  "difficulty": "The stages depend on each other. A correct implementation must capture all finite witnesses, count optimal choices and share identical subtrees without losing alternatives.",
+  "evidence": "See the shipped example outputs, the worked reasoning in judge/reference.md and the independent variation in judge/cases/expected.json.",
+  "limitations": "Public teaching material with synthetic inputs. These cases cannot establish general correctness or measured difficulty.",
+  "method": "Run the handout checks in isolation. For the variation, compare one saved JSON result against judge/cases/expected.json using the published rules.",
+  "outcome": "The report distinguishes removed operations, regression directions, redundant probes, affected builds and optimal adaptive diagnoses.",
+  "reference": "reference.md",
+  "request": "Recover the correct contracts from packed revisions, prove directional regressions and design optimal diagnostic calls.",
+  "source": "Sanitized teaching edition of task 100. The original source record is omitted.",
+  "source_id": "lesson-T100"
+}

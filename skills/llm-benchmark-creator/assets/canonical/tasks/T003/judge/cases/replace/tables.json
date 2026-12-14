@@ -1,0 +1,36 @@
+[
+  {
+    "table-uuid": "AABBCCDD-EEFF-0000-0001-ABCDEF012345"
+  },
+  {
+    "table-uuid": "AABBCCDD-EEFF-0000-0001-ABCDEF012345\n"
+  },
+  {
+    "table-uuid": "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "table-uuid": "AABBCCDD-EEFF-0000-000１-ABCDEF0１2345"
+  },
+  {
+    "table-uuid": "AABBCCDDEEFF00000001ABCDEF012345"
+  },
+  {
+    "table-uuid": false
+  },
+  {
+    "table-uuid": null
+  },
+  {
+    "table-uuid": 0
+  },
+  {
+    "table-uuid": " AABBCCDD-EEFF-0000-0001-ABCDEF012345"
+  },
+  {
+    "table-uuid": "{AABBCCDD-EEFF-0000-0001-ABCDEF012345}"
+  },
+  {},
+  {
+    "table-uuid": "aabbccdd-eeff-0000-0001-abcdef012345"
+  }
+]

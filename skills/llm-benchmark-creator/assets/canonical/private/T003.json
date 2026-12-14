@@ -1,0 +1,44 @@
+{
+  "action": "Validate the complete input as a string of ASCII hex groups, then lowercase it.",
+  "adaptation": "A constructed hexadecimal pattern replaces the example identifier. No table data or catalogue connection is needed.",
+  "area": "Identifier normalization",
+  "controls": "The starter fails the original checks and the variation. A trusted implementation passed both locally. No participant scores are included.",
+  "criteria": [
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Trimming whitespace before validation accepts record 2. A Unicode digit class accepts record 4.",
+      "expected": "The full-width digit and trailing newline both yield null.",
+      "observation": "Inspect records 2 and 4.",
+      "quote": "ASCII hexadecimal digits separated by exactly four hyphens",
+      "rule": "Exact grammar"
+    },
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "A parser requiring a particular UUID version rejects the nil value.",
+      "expected": "The nil value survives unchanged.",
+      "observation": "Check record 3.",
+      "quote": "The all-zero identifier is valid.",
+      "rule": "Nil identifier"
+    },
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Filtering bad records changes array positions.",
+      "expected": "The array has 12 elements and the last identifier is intact.",
+      "observation": "Count the elements and check the last result.",
+      "quote": "Process every record independently.",
+      "rule": "Independent positions"
+    }
+  ],
+  "difficulty": "The work is local to one value. The main risk is accepting notation outside the documented grammar.",
+  "evidence": "See the shipped example outputs, the worked reasoning in judge/reference.md and the independent variation in judge/cases/expected.json.",
+  "limitations": "Public teaching material with synthetic inputs. These cases cannot establish general correctness or measured difficulty.",
+  "method": "Run the handout checks in isolation. For the variation, compare one saved JSON result against judge/cases/expected.json using the published rules.",
+  "outcome": "Valid identifiers have canonical case. Invalid or missing values produce null in the same position.",
+  "reference": "reference.md",
+  "request": "Normalize table IDs while preserving record positions.",
+  "source": "Sanitized teaching edition of task 3. The original source record is omitted.",
+  "source_id": "lesson-T003"
+}

@@ -1,0 +1,130 @@
+{
+  "status": "ok",
+  "quality": [
+    4,
+    8,
+    6
+  ],
+  "count": 3,
+  "starts": [
+    0,
+    1
+  ],
+  "support": [
+    [
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        3
+      ]
+    ]
+  ],
+  "observations": [
+    7,
+    7
+  ],
+  "p95": [
+    3,
+    3
+  ],
+  "report": {
+    "coverage": [
+      [
+        "batch",
+        "driver",
+        0,
+        "ok"
+      ],
+      [
+        "batch",
+        "driver",
+        1,
+        "ok"
+      ],
+      [
+        "batch",
+        "driver",
+        2,
+        "ok"
+      ],
+      [
+        "batch",
+        "driver",
+        3,
+        "ok"
+      ],
+      [
+        "batch",
+        "executors",
+        0,
+        "ok"
+      ],
+      [
+        "batch",
+        "executors",
+        1,
+        "ok"
+      ],
+      [
+        "batch",
+        "executors",
+        2,
+        "ok"
+      ],
+      [
+        "batch",
+        "executors",
+        3,
+        "ok"
+      ]
+    ],
+    "streams": [
+      [
+        "batch",
+        "driver",
+        {
+          "windows": 3,
+          "broken": 0,
+          "resets": 0,
+          "observations": 4,
+          "totalMs": 4,
+          "p95": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "batch",
+        "executors",
+        {
+          "windows": 3,
+          "broken": 0,
+          "resets": 0,
+          "observations": 3,
+          "totalMs": 9,
+          "p95": [
+            3,
+            3
+          ]
+        }
+      ]
+    ],
+    "overall": {
+      "windows": 6,
+      "broken": 0,
+      "resets": 0,
+      "observations": 7,
+      "totalMs": 13,
+      "p95": [
+        3,
+        3
+      ]
+    }
+  }
+}

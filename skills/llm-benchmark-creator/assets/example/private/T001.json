@@ -1,0 +1,35 @@
+{
+  "source_id": "episode-1",
+  "source": "Practice task A, a fictional event.",
+  "request": "Reconcile a ledger balance when records can arrive repeatedly.",
+  "action": "Count the first event for each key.",
+  "outcome": "Duplicate entries leave the balance unchanged.",
+  "evidence": "Manual check of the fictional input gives 5 + 5 − 6 = 4. There is no real source record.",
+  "adaptation": "A list of pairs stands in for the ledger.",
+  "area": "Accounting",
+  "difficulty": "One local rule. The probability of success is unknown.",
+  "method": "Compare several implementations using the same observable result.",
+  "limitations": "No external ledger is needed. The exercise does not include a runner.",
+  "controls": "Planned controls include an empty submission, summing all rows, keeping the last value, independent prefix scans and a set of IDs. No trials have been run.",
+  "reference": "reference.md",
+  "criteria": [
+    {
+      "rule": "Deduplication",
+      "basis_file": "TASK.md",
+      "quote": "Count only the first occurrence of each ID in list order.",
+      "case_file": "cases/01.md",
+      "expected": "4, −2 and 0, all integers.",
+      "counterexample": "Keep the last amount, sum unique amounts or sum all rows.",
+      "observation": "Check the value and type on each call."
+    },
+    {
+      "rule": "State",
+      "basis_file": "TASK.md",
+      "quote": "Leave the input unchanged and retain no state between calls.",
+      "case_file": "cases/02.md",
+      "expected": "0 and 6 in either call order with both inputs intact.",
+      "counterexample": "Retain keys across calls or remove duplicates in place.",
+      "observation": "Repeat in reverse order and compare the saved copy."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "suite": "2e3a30153bfc90b1b851b6dfa03e42841fac8d6872cc83b389a4355f126b5b43",
+  "tasks": {
+    "T003": {
+      "card": "324b20f5e0e4d965d379c29b26e500a536ed551eba5c5f6982f946ebbc7cafe4",
+      "judge": {
+        "README.md": "c894e5921f663e703e0eefffdb278d9141ae7324fffa82658cc0c4ce812ed235",
+        "cases/01.md": "2acebf9278c43e4a66633483632f51553a39837b80fe0a56caee96f510d4e1c4",
+        "cases/expected.json": "8bec9792b338f0ba5c2d31bfa98d4e6f8ea0d5f650633772dc6fe79f42f96550",
+        "cases/manifest.json": "5b52fecb88b5a3ee3553d9bbc9786a9abc6fe9fc135699b4dbb600f7cd88cde0",
+        "cases/replace/tables.json": "39b8588e768838503d04d4a04f861c1f322c22a0f79a20ed8e4eb0746227cc42",
+        "reference.md": "a15646c48e4503aa3ceffe36ca67d04bd42b4557cd44bf60031ee22342c36157"
+      },
+      "protected": [
+        "cases/01.md",
+        "reference.md"
+      ],
+      "public": {
+        "EDITABLE.json": "af1d83b1617852bd3555b92a56d2a4069a8dab72e261b5e0ae6a11badb3c6ca2",
+        "FORMAT.md": "6bfe5f28fbd0720222032f32cbdbceb7c9a1b42da4470202e529c8cb878a43cf",
+        "TASK.md": "5235f0a3dbc38fc03167d19666aeaf0c63ae1451b4dd4d5e86e5be8a4ad7ec5b",
+        "check_example.py": "bf87e5558360ebf1cc121163af33cc2869e1cc12b3d0b7041296971958e8cd35",
+        "example-expected.json": "ba1b6d1eab6ac2efc170c17601f79411403101e633c0ddc25f89a7b5d6c6f336",
+        "example/tables.json": "3e3978488647e2992e44c804281389319a06e343e3b6f5a34b43fde1f8cd5d65",
+        "run.py": "cc32128bf737a06590842a1f227409c2a6bdb27185c731a07932797bbbbb1994",
+        "src/table.py": "c77f4d390df873df3a688c67ecb8efc970f7a2d1476c0926a4e01d4121036681"
+      }
+    },
+    "T035": {
+      "card": "631846a81714d63532f2d67887f29496312f93c9f041c8081617f6c4cccb83c8",
+      "judge": {
+        "README.md": "83f083dd8ba6933f28356434177151169ce48299c5928e15f422b9c6ba264d5e",
+        "cases/01.md": "e83d338f121664a942e9ff148efd502b96e8434b8d73475d2a43d3b9ea89ae11",
+        "cases/expected.json": "d3f9f399a620f84615ac1a68c08bcf9fe3d663901c5022ef0f888343a9aaedde",
+        "cases/manifest.json": "5b52fecb88b5a3ee3553d9bbc9786a9abc6fe9fc135699b4dbb600f7cd88cde0",
+        "cases/replace/snapshot.json": "cfb3a6c906b888ebcbe9d5cbc65b65f29b448e006150f8b48dbdbc97eb9848c2",
+        "reference.md": "ea7dc56ea98334336c85dd59f304f913fce6cd42e2f029232fa788f965ac5a55"
+      },
+      "protected": [
+        "cases/01.md",
+        "reference.md"
+      ],
+      "public": {
+        "EDITABLE.json": "0a3afd30c780f8dbd729b3cdd2dd8d337bbb2890bec61514ef1408fec23fc11e",
+        "FORMAT.md": "4bf12699011aaa24fe026167d2a1226b598995bcaf1266880c686b410a1352d1",
+        "TASK.md": "c25b6ee0815244a241e9e08e485400cbcf82156d04cd90e349fa0960c65d2b09",
+        "check_example.py": "bf87e5558360ebf1cc121163af33cc2869e1cc12b3d0b7041296971958e8cd35",
+        "example-expected.json": "1c1e00fbc86d7423282cdedc9e062a99e347e2d89592a2d5f0e4f56f444ab946",
+        "example/snapshot.json": "ad4b58e0adfb5ba20a9b1694a7de70dc2641ba0936f333c16910b595f61b8ddc",
+        "run.py": "f3e205b19ce619d987c2fc447abc3db432e58a7ab8d6db23193ee7540416bdd4",
+        "src/panels.py": "e0163bd1f776d1475bc573740dd1d96c60ea296b0f363b43af31fd8a149e44e9"
+      }
+    },
+    "T053": {
+      "card": "a93e5235b61d314527971ec10d160eb83a618e979b97f9aab1cbe736fc30d5f9",
+      "judge": {
+        "README.md": "344e49965e33513a1d5e7f29cc40667d5d1641137e51088320efd78677a50a96",
+        "cases/01.md": "ca2c4222793dfa01263fcfc75c9b5871ec5f7e7a4fb5080c389690fb2a7a407f",
+        "cases/expected.json": "01c4a489c9c1bf67c212e62b3eda73270d68d650f17a33d81079a1a607017be1",
+        "cases/manifest.json": "6f0f653a2ef4e121d94cf916209020226508a53a952c2def258e0e5f732686ca",
+        "cases/replace/queue.json": "a43b834358c278a4e0e24853f04f3d0d6820557e1fa9cbca499cacb645106fac",
+        "reference.md": "a6d7dd65b8d5cced6e621696d11e44fe9934436d0350d0c343cd3f8bfca008b3"
+      },
+      "protected": [
+        "cases/01.md",
+        "reference.md"
+      ],
+      "public": {
+        "EDITABLE.json": "262eb9cbd8c3580647d57053fd5bf003c12d3f22298d4061cbb7658a4cfab74b",
+        "QUEUE.md": "7612a136670e3c7e06e92784d423b53308720f4fc262223811d96209357b9dd6",
+        "TASK.md": "d79e8044e33274614f71164452762938df6a9d32f13cbdbe53a8035ea00b0a21",
+        "check_example.py": "2ffd535dbcd76b4eac316f261075e6768a874d29ea136a3e887072f52ccef581",
+        "example-expected.json": "f6c5da03fbd60e8ac604eacf0c8e0407b915fc5a00c5b76441014ee957027688",
+        "example-queue-expected.json": "c41250fb47f098a0d25dbedea4dd0e8a36293a2b659bcd7e6ed09ec4adb435dc",
+        "example-queue/graph.json": "8eea22c0bb4e83f3b16cfb127423c99107fc5dc779fe1a2ef4b34a5ad22d871f",
+        "example-queue/pipeline.json": "a3d25809bea9dbb5228954601c6db411b145d7bb3ce69bcd242718f3c6af2f1a",
+        "example-queue/queue.json": "139d56adc8e60ce568686b064371bb4c1d36fab130101b904d2081c6c01d54b8",
+        "example/graph.json": "293dea211e20041dc7da5aa8454030576a5386e29ae127aecf254810727c7deb",
+        "example/pipeline.json": "a7d65ae2604fd1679a0a9e682fa4ad6002fa1fd85de437f94d6474e4860fea05",
+        "run.py": "78c3f85a36ffd5544dc0457c803eec034c47905babb4621f14623dc7122dd04b",
+        "src/age.py": "da4a7e38b6efad2bc4e25c07dda239ca7775edb905fe232ce883440751037b7c"
+      }
+    },
+    "T074": {
+      "card": "abacbb42b1db7e1e0f65f06fa5c41c1be96baef64d1c921621f11b9bc7f0901f",
+      "judge": {
+        "README.md": "594ab87d722dbdbb07107eb23ae84e0a1327149a9eeaf880ce0428c9d325a680",
+        "cases/01.md": "96cf0759c17b62db63bac4b9c2ba9f1ec63dd4177f849eb5972430285dbf2e1d",
+        "cases/expected.json": "52f01458968c21a32528707cafc8b02e006b31fe40d7225f8bb3aab0be823126",
+        "cases/manifest.json": "5b52fecb88b5a3ee3553d9bbc9786a9abc6fe9fc135699b4dbb600f7cd88cde0",
+        "cases/replace/attempts.jsonl": "6c11c2f788c2437b99c7462efc1762d1f164257fa03dce8c7ae1629fdae0aa45",
+        "reference.md": "c5a7d08f4a11f23b9c159be11ec82b62fde280c53a09b974beb2773a58caac08"
+      },
+      "protected": [
+        "cases/01.md",
+        "reference.md"
+      ],
+      "public": {
+        "EDITABLE.json": "a9ed6acecdd7228a9ac3e8c26af593d74fc3a1a1040023f04024bc4b16cac8cf",
+        "FORMAT.md": "83b345160386bad9bce8309c9b3812c1f5c13dfaaa2072bf6cc771b7092c44cc",
+        "TASK.md": "0dfe9a7482769b137be135ead2b4d9bac7a05c4ac27304ca038b1a4074ffa8ce",
+        "check_example.py": "621c13891ce58fbb86fcd63191d5122752663e7f2977f38ede97db3c2d4373cb",
+        "example-expected.json": "936452215d2483d0c7b44de6a1bca0e9f449c1c0eafad6fae8161cbf9b140b4e",
+        "example/attempts.jsonl": "9f60100a4f8b6f7b1da868d12908bdda9885150b0a5d15a4bdee458c35dff277",
+        "example/captures/part-000.prom": "ba2ded8077845f20ec5841a33c64e9e2ae813450647a7ed666d9bd5bc102867a",
+        "example/captures/part-001.prom": "de9fe3e2b485a6f27c868c09c428e04428d6213a982dadcbed2a2504305bc5d7",
+        "example/captures/part-002.prom": "0e5ac24a9e1823ac842330cc62053c84517548d836c316f983c853d292cf7b03",
+        "example/captures/part-003.prom": "3f0bb9a359b503954760e37fa9ef904d66abbe92e2ed0306a81c5e3d17bb478a",
+        "example/captures/part-003.prom.gz": "956f3c749451f3d9c4d5fe9d937b051d106c94c08ca85a7a007237df30fd9eeb",
+        "example/captures/part-004.prom": "3714a9c89b68e9843ea367b190404c1018e7b6800573e8627a2964d4e922facf",
+        "example/captures/part-005.prom": "a0e19bd8475cf025940e83548de96465134ca592bb8623fb486405694bbda889",
+        "example/captures/part-006.prom.gz": "bc3b1bdce2a8f89d762d47a4ced5f5edfae42b8deea3c94b7a39bb47606f18ef",
+        "example/captures/part-007.prom": "4291b284ab36f9be88179d09e04c39f51331537400d0d39a25ad32072588f2d3",
+        "example/captures/part-008.prom.gz": "c89f77ca708a28bb88bd256fda0fcdb874380f4f884d1e3e91490830ea89e6b8",
+        "example/captures/part-009.prom": "942fd6253c41c1359f6194980b1c10b54d0f63ad90c633cad19d910234ad0d2b",
+        "example/plan.json": "4c4c83ec6a723f85a11fd13fc2d4682ab53a6c472ca6ce10f6b54d0d7b70dc68",
+        "run.py": "500f675a0142a0659b87e101275886c98ac123bd51f33f929aafa4c564b2935b",
+        "src/exposition.py": "f3abb76da2a110511e190deed9c9657de32fd90664cb2af1f36033a9264df152",
+        "src/histogram.py": "407d0cff4f1c9213ae82b0432c073bc97c46d893e719fbd18a5d61178137d51a",
+        "src/report.py": "c8f5c093d605bfae208ed61dc3082ac36a364b3df56814a557d1850361fe4199"
+      }
+    },
+    "T089": {
+      "card": "9f13ed0f5f6b493c0a299a75cf0f60e6d2310d7e9d0225f5c32d2544cecd9ec0",
+      "judge": {
+        "README.md": "86b7f452704362331704d547a9c10bad9ec89fad7b4d961768c8ffe7cdffa72f",
+        "cases/01.md": "e07fa46acd37f3dd0c78cca670e9310c094e9dd107506e97a2306cc91f2afc2a",
+        "cases/expected.json": "106e61d7c5e253a2faee1ccf09dd8520406c9d2750458a912190a17ee741edc3",
+        "cases/manifest.json": "5b52fecb88b5a3ee3553d9bbc9786a9abc6fe9fc135699b4dbb600f7cd88cde0",
+        "cases/replace/clients.json": "a28bf6a83b902f6e4d6ea23fa1eeca99852f008048e1395716cd8354dfdc659a",
+        "reference.md": "c09d923d404258809d5e735a958ba26a0bfc853efa7f8650f522a798a61ec7b8"
+      },
+      "protected": [
+        "cases/01.md",
+        "reference.md"
+      ],
+      "public": {
+        "CONTRACT.md": "00bc508b43fdcf0646a5ec1f85ac61cc6e8553d48d92a34c51d3f7c7b76380a6",
+        "EDITABLE.json": "43db252b6f985e592c41610c114e7f0d90e3b9bf64f8da4182aa45a126ea336e",
+        "METERS.md": "06c1c8e033704267ca81db9204d0cb331f859ea7ae5035f5ccb6e8560e632900",
+        "TASK.md": "4bc734cf9b7c3bd7eb2bc98e282c433fd0c14c708cd24719b46a494ca4716e8a",
+        "check_example.py": "e04b1b4e2b4f256f2c66eaab64a49cf39fb11bcad7365216bd3e9e2b25c15b2d",
+        "example-expected.json": "195789024f02821d5953014a4bd6e6643e2e103a09cc3cb98259660ac781e0d8",
+        "example/clients.json": "9768ad78ad79c01308a8e0e67c1e7be1ba9098962e0edc56f1612a0ba39a53e0",
+        "example/history.jsonl": "560855f1f956378b5e0e1c3d186cf1b085ede7b9686822aa0f65378cb44e9606",
+        "example/storage.db": "d4c403418185bb3ac3583c69df655341a57d07a3d2a76d3f9410cda954769358",
+        "run.py": "9082d9008f68083c0e0a3b583ccc4de7840ca27653da84315bfacf2420546cd2",
+        "src/auditor.py": "53e5b62a794b93f68cef9481300457343cc12fd35d4a7b60b6c8da187f3039d0",
+        "src/worker.py": "5d727afc6c9f1c7bada4c4db6af02e5059d6f04085abab4d7a2252c7fc22a4b3"
+      }
+    },
+    "T100": {
+      "card": "889275f823824fba1b2883112d2535f20d1162e59e829548db2a142df8130850",
+      "judge": {
+        "README.md": "ce6a4fcfe82c3bb4bc25997cde0915771961d36cd76329debf1a2386f9582efd",
+        "cases/01.md": "11250571524ce5933372caa7a676c4577fea2eb5ea73aa8c01c4438b9d33c08f",
+        "cases/expected.json": "2b52b7edfaf98c8de2fd9139663711f0e6a0d84e761682e17b40b2e0e5272a39",
+        "cases/manifest.json": "6a97d6591bc2efb620d37ff91d2f380ecd9359d389b50cc5d15107e51cdaa9ff",
+        "cases/replace/contract.json": "fc85dabc928b024ed5f60773a3d2486c0c2f8f10cc9dcded906d266c6531104d",
+        "reference.md": "1241dfdb1e98c39ae65dcfd188cc388b605bd98cd2ce71dbcd60ec9d28b9fc8f"
+      },
+      "protected": [
+        "cases/01.md",
+        "reference.md"
+      ],
+      "public": {
+        "CLIENTS.md": "4733b3c4ea6d72ccdbf223e3076aa561bd670460d1364cbdbf31a494f1eee738",
+        "CONTRACT.md": "9dddebad6fcc925136526cb8926a7fb164283db5338b3f3be4580d0557c2a6d3",
+        "EDITABLE.json": "ff3d27ec7752abd8617987742c03753ddb831690a6036a94afe4885875001603",
+        "FORMAT.md": "8fb101b4e04539e01f060da5aab1f0e51f35af8296f46329b0b7d5607a516bf7",
+        "PACK.md": "f2b63cab83ea7a23969e0400a2eea339094766f5451f1d2e72bd9ecaf9e3875b",
+        "REPORT.md": "4b76e2e7356ab26a67fc28232e009f03538acc5581841fb9eebab49308c2a6d9",
+        "TASK.md": "0812c4b270f47b89b879d099e66631e94efca6b301be255c826991c056e76c0b",
+        "check_example.py": "713f94716ef8d7602a8802ba8cebba7f869ee2b716aadcfed03670aebd7de5f0",
+        "example-contract-expected.json": "37e26a38023c6696b2e8bb1822294113b41f193b14ae0d1003a69baf6ec3c188",
+        "example-contract/clients.json": "a037a1a03a8bb403090a0fe125137117758c2a395471299e4e3f5dc905168a63",
+        "example-contract/contract.json": "a10aa3602acc2508b52f7bf9a86f4cb12932ae23344d244489055a779acf4a0e",
+        "example-contract/job.json": "96794ff583de2ed91716c3985dc1d2e99c1300f55e04845eb349704136480486",
+        "example-contract/objects/pack/pack-4af681f7adf198591d0c9ec07327c753f8580b18.pack": "e6266d590d71cbee4b5c92276c65977da8b6346171c37430a791d6094d6be99b",
+        "example-contract/ranks.json": "c984e7f7ab75eda47c2772de308b3fca8eecfb6c223a850099424a57d824921a",
+        "example-contract/wire.json": "258cd4bc357630d221f4566011f2a8a511db796d777effcb8be21d2bf99ca555",
+        "example-expected.json": "df21d90a3161bacd63314dfa2ee202795cbb73a6402a06a936bf49819dfb7dbd",
+        "example/clients.json": "228d098ed78e28eb901d66eedf0029d28f4114ea4eac4d5c6a0c571edcc5d1bd",
+        "example/job.json": "cb213fc86001e27a2bb2e06da1e04cf8cd7ff40579d50ff0da68f0702899d6e7",
+        "example/objects/pack/pack-6fa05a5c0718ed74c7623f0090b34dd5b5c795b5.pack": "5dc4f5a1543d2a5ea69b834e5e148d1e6bc1572d4f10593f68e916900730185d",
+        "example/ranks.json": "f256350507a8f30f1c02422e26a972ad4e229eb5a041c38cc0de9b42db6a77d6",
+        "example/wire.json": "168acda57295277981f465051ba27c1ead40a474501cc154cd723d958a4a102f",
+        "run.py": "ce684852b91507b38d5987115989bae56ae5f708f44bad64e131ddc06695f431",
+        "src/clients.py": "7c1b7e5df58a91b40541cc4d28a0b7c9923ed97da017aac3d0cded7fb7ec8dc5",
+        "src/contract.py": "edeefa36b2b0969224082511d47fd60ce57f5a7fb4c853e200b610dde836645b",
+        "src/gate.py": "60c4ddf84c2a212beb96607a6316bde79899259de530001c14cc1231f26b8393",
+        "src/gitrepo.py": "7b60deb1c1abf1f28c4743194606608b4b9ea4aff45cf790bd6df7d14096ba7c",
+        "src/semantics.py": "576dc021557eca851b921d7b8ee2206ec258199c0f48fabc3214db73a06fe37e"
+      }
+    }
+  }
+}

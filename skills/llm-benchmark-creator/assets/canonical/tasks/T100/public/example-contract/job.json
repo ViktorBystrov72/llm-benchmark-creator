@@ -1,0 +1,8 @@
+{
+  "event": "merged_result",
+  "path": "service/schema.json",
+  "fetched_target": "e9570038c5a182a3aed0f9882c6692a782e5a32b",
+  "target_sha": "ed41ab7ba6be5c200876237b00be798e504c4ae8",
+  "commit": "e9570038c5a182a3aed0f9882c6692a782e5a32b",
+  "source_sha": "4a8ccb53d79a7d4fa64074f3caca33f24e2826f0"
+}

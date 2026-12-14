@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "suite": "4ece655f2ad82e2cee6c564317eb8b08b6f9efcc011f8da4fa3383f0c8db1d02",
+  "tasks": {
+    "T001": {
+      "card": "0c770e8a681bc257068434e76f388b605927ccec9556a3b1d15dcdc6817d09d4",
+      "judge": {
+        "README.md": "21298a57274a8ac4124befe9491d4ce56250203167c61be3a372a51d37964f1f",
+        "cases/01.md": "3b1569bf5d92946ed87f1cf7c6db1ce4d9939b79a4f56757ffe82d175815f684",
+        "cases/02.md": "aa52eb355af52033274e3676195ae755576a2758e87376882a587bd34c3a0ab5",
+        "reference.md": "7758cdc00e6c06a2e82889b943bf2708fcb65388625c2d801cbe6c20a780c705"
+      },
+      "protected": [
+        "cases/01.md",
+        "cases/02.md",
+        "reference.md"
+      ],
+      "public": {
+        "TASK.md": "e4a6fd34435cbd354c96468e0a5797d837c883456f9cef5f001faa6efbe3b4ae"
+      }
+    },
+    "T002": {
+      "card": "531f67f63d8f5ba93af7103bfb5f335a2cf3b8ffeedca2f2cbefaeed8c4e0991",
+      "judge": {
+        "README.md": "b2ca6354faba156d344ef2dee0a6e253640c55fea3a7c45a26f119d71a1a6431",
+        "cases/01.md": "2ed0d0e4c21486fc85a0eddac5962e9f9504754de12bf0286fb6500d130a943b",
+        "cases/02.md": "772b10858645dbf8a4dac5fbe6776721c4bba99cd3877f87268d9fe1788d933d",
+        "reference.md": "e3babf0173222732ec885d21f87eddee4552b4df32cd110054fbd1b768bec8a6"
+      },
+      "protected": [
+        "cases/01.md",
+        "cases/02.md",
+        "reference.md"
+      ],
+      "public": {
+        "TASK.md": "9bf87ddddca52816aaf48f6986485d29f1521bf2714b6044ad52534cf381df68",
+        "changes.md": "5c6afc8b925345103b504835ad126e04f4da9ecf92354b825ad604866ca1ab61",
+        "schedule.md": "2dd74705505a83d94b2634ca995efba1346d6fd72509d38887ccbda7635f4c76"
+      }
+    }
+  }
+}

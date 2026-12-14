@@ -1,0 +1,6 @@
+{
+  "optional_helpers": "src/*.py and nested Python helpers",
+  "targets": [
+    "src/panels.py"
+  ]
+}

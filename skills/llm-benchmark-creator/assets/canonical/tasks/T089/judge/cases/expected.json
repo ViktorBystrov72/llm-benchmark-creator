@@ -1,0 +1,220 @@
+{
+  "events": [
+    [
+      1,
+      "s",
+      "update",
+      "q",
+      {
+        "data": {
+          "storage": "71680Mi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "2Gi",
+          "iops": 12
+        }
+      }
+    ],
+    [
+      1,
+      "w",
+      "update",
+      "n",
+      {
+        "data": {
+          "storage": "1Gi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "7168Mi",
+          "iops": 12
+        }
+      }
+    ],
+    [
+      1,
+      "revision-0",
+      "update",
+      "m",
+      {
+        "data": {
+          "storage": "2048Mi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "2Gi",
+          "iops": 12
+        }
+      }
+    ],
+    [
+      1,
+      "revision-0",
+      "update",
+      "n",
+      {
+        "data": {
+          "storage": "2048Mi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "7168Mi",
+          "iops": 12
+        }
+      }
+    ]
+  ],
+  "state": [
+    [
+      "k",
+      "other",
+      "a",
+      3,
+      "meta-k",
+      {
+        "data": {
+          "storage": "1Ti",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "1024Mi",
+          "iops": 12
+        }
+      }
+    ],
+    [
+      "m",
+      "lab",
+      "a",
+      3,
+      "meta-m",
+      {
+        "data": {
+          "storage": "2048Mi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "2Gi",
+          "iops": 12
+        }
+      }
+    ],
+    [
+      "n",
+      "lab",
+      "a",
+      3,
+      "meta-n",
+      {
+        "data": {
+          "storage": "2048Mi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "7168Mi",
+          "iops": 12
+        }
+      }
+    ],
+    [
+      "q",
+      "lab",
+      "b",
+      3,
+      "meta-q",
+      {
+        "data": {
+          "storage": "71680Mi",
+          "class": "fast",
+          "readOnly": false
+        },
+        "wal": {
+          "storage": "2Gi",
+          "iops": 12
+        }
+      }
+    ]
+  ],
+  "cert": {
+    "cost": 1,
+    "status": "ok",
+    "ways": 6,
+    "always": [
+      "revision-0",
+      "s",
+      "w"
+    ],
+    "sometimes": [
+      "revision-0",
+      "s",
+      "w"
+    ],
+    "order": [
+      "r",
+      "s",
+      "w",
+      "t",
+      "revision-0"
+    ],
+    "modes": {
+      "api": 0,
+      "metrics": 0,
+      "pod": 1
+    },
+    "pinned": {
+      "api": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        null
+      ],
+      "metrics": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        null
+      ],
+      "pod": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        null
+      ]
+    }
+  }
+}

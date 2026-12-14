@@ -1,0 +1,8 @@
+{
+  "optional_helpers": "src/*.py and nested Python helpers",
+  "targets": [
+    "src/exposition.py",
+    "src/histogram.py",
+    "src/report.py"
+  ]
+}

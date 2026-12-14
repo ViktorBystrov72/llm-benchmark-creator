@@ -1,0 +1,75 @@
+{
+  "start": "start",
+  "actions": [
+    {
+      "from": "start",
+      "cost": 2,
+      "when": 1,
+      "legs": [
+        {
+          "direction": "POST /observe request",
+          "send": [
+            "ping"
+          ],
+          "read": [
+            "yes"
+          ],
+          "set": []
+        }
+      ],
+      "relation": "one",
+      "labels": [
+        "outside",
+        "0",
+        "1"
+      ],
+      "next": {
+        "0": "start",
+        "1": "start",
+        "outside": "start"
+      }
+    },
+    {
+      "from": "start",
+      "cost": 1,
+      "when": 3,
+      "legs": [
+        {
+          "direction": "POST /observe request",
+          "send": [
+            "ping"
+          ],
+          "read": [
+            "yes"
+          ],
+          "set": []
+        }
+      ],
+      "relation": "one",
+      "labels": [
+        "outside",
+        "0",
+        "1"
+      ],
+      "next": {
+        "0": "start",
+        "1": "start",
+        "outside": "start"
+      }
+    }
+  ],
+  "samples": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ]
+}

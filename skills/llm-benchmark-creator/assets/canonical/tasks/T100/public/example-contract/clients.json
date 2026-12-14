@@ -1,0 +1,71 @@
+{
+  "features": [
+    "switch0",
+    "switch1"
+  ],
+  "public": [
+    1
+  ],
+  "circuit": [
+    [
+      "const",
+      false
+    ],
+    [
+      "const",
+      true
+    ],
+    [
+      "flag",
+      0
+    ],
+    [
+      "flag",
+      1
+    ]
+  ],
+  "valid": 1,
+  "samples": [
+    "0",
+    "1",
+    "4",
+    "12"
+  ],
+  "rules": [
+    [
+      "mark",
+      0,
+      [],
+      2
+    ],
+    [
+      "ping",
+      2,
+      [],
+      1
+    ],
+    [
+      "yes",
+      2,
+      [],
+      2
+    ],
+    [
+      "never",
+      2,
+      [],
+      0
+    ]
+  ],
+  "modes": [
+    "mark",
+    "ping",
+    "yes",
+    "never"
+  ],
+  "entry": {
+    "POST /submit request": [
+      "mark"
+    ]
+  }
+}

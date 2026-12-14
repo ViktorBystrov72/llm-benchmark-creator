@@ -1,0 +1,49 @@
+{
+  "levels": [
+    {
+      "count": 1,
+      "ids": [
+        "T003"
+      ],
+      "label": "Easy"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "T035"
+      ],
+      "label": "Medium"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "T053"
+      ],
+      "label": "Above average"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "T074"
+      ],
+      "label": "Hard"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "T089"
+      ],
+      "label": "Very hard"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "T100"
+      ],
+      "label": "Nearly impossible"
+    }
+  ],
+  "name": "Six worked examples",
+  "schema": 1,
+  "version": "1.1"
+}

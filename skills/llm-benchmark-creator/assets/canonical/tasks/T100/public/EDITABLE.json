@@ -1,0 +1,10 @@
+{
+  "optional_helpers": "src/*.py and nested Python helpers",
+  "targets": [
+    "src/gate.py",
+    "src/gitrepo.py",
+    "src/semantics.py",
+    "src/clients.py",
+    "src/contract.py"
+  ]
+}

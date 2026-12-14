@@ -1,0 +1,503 @@
+{
+  "removed": [
+    "PATCH /items/00"
+  ],
+  "breaking": [
+    "POST /items/00 request",
+    "POST /items/01 response"
+  ],
+  "single": [],
+  "count": 4,
+  "size": "12",
+  "variants": 396,
+  "suites": [
+    [
+      {
+        "root": 2,
+        "catches": [
+          "POST /items/00 request"
+        ]
+      },
+      {
+        "root": 4,
+        "catches": [
+          "POST /items/00 request"
+        ]
+      },
+      {
+        "root": 5,
+        "catches": [
+          "POST /items/01 response"
+        ]
+      },
+      {
+        "root": 6,
+        "catches": [
+          "POST /items/01 response"
+        ]
+      }
+    ],
+    [
+      {
+        "root": 2,
+        "catches": [
+          "POST /items/00 request"
+        ]
+      },
+      {
+        "root": 4,
+        "catches": [
+          "POST /items/00 request"
+        ]
+      },
+      {
+        "root": 5,
+        "catches": [
+          "POST /items/01 response"
+        ]
+      },
+      {
+        "root": 7,
+        "catches": [
+          "POST /items/01 response"
+        ]
+      }
+    ],
+    [
+      {
+        "root": 2,
+        "catches": [
+          "POST /items/00 request"
+        ]
+      },
+      {
+        "root": 4,
+        "catches": [
+          "POST /items/00 request"
+        ]
+      },
+      {
+        "root": 6,
+        "catches": [
+          "POST /items/01 response"
+        ]
+      },
+      {
+        "root": 7,
+        "catches": [
+          "POST /items/01 response"
+        ]
+      }
+    ],
+    null,
+    null
+  ],
+  "nodes": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      4,
+      0,
+      1
+    ],
+    [
+      2
+    ],
+    [
+      4,
+      0,
+      3
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      3
+    ]
+  ],
+  "clients": {
+    "segments": [
+      {
+        "code": "00",
+        "builds": "7",
+        "sample": [
+          "000000",
+          "001001",
+          "010010",
+          null,
+          "000000",
+          null,
+          null
+        ]
+      },
+      {
+        "code": "02",
+        "builds": "3",
+        "sample": [
+          "000001",
+          "011001",
+          "100101",
+          null,
+          "000001",
+          null,
+          null
+        ]
+      },
+      {
+        "code": "11",
+        "builds": "4",
+        "sample": [
+          "000100",
+          "010110",
+          "100000",
+          null,
+          "000100",
+          null,
+          null
+        ]
+      },
+      {
+        "code": "12",
+        "builds": "2",
+        "sample": [
+          "001011",
+          "010011",
+          null,
+          null,
+          "001011",
+          null,
+          null
+        ]
+      },
+      {
+        "code": "22",
+        "builds": "28",
+        "sample": [
+          "000010",
+          "000011",
+          "000101",
+          null,
+          "000010",
+          null,
+          null
+        ]
+      }
+    ],
+    "visible": [
+      {
+        "codes": [
+          "00",
+          "02",
+          "22"
+        ],
+        "clients": "3",
+        "first": "0000"
+      },
+      {
+        "codes": [
+          "00",
+          "12",
+          "22"
+        ],
+        "clients": "2",
+        "first": "0001"
+      },
+      {
+        "codes": [
+          "00",
+          "22"
+        ],
+        "clients": "2",
+        "first": "1011"
+      },
+      {
+        "codes": [
+          "11",
+          "22"
+        ],
+        "clients": "4",
+        "first": "0010"
+      },
+      {
+        "codes": [
+          "22"
+        ],
+        "clients": "3",
+        "first": "0110"
+      }
+    ],
+    "switches": [
+      [
+        {
+          "off": "00",
+          "on": "11",
+          "pairs": "2",
+          "first": "000000"
+        },
+        {
+          "off": "00",
+          "on": "22",
+          "pairs": "1",
+          "first": "001001"
+        },
+        {
+          "off": "02",
+          "on": "22",
+          "pairs": "1",
+          "first": "000001"
+        },
+        {
+          "off": "11",
+          "on": "00",
+          "pairs": "2",
+          "first": "000100"
+        },
+        {
+          "off": "12",
+          "on": "22",
+          "pairs": "2",
+          "first": "001011"
+        },
+        {
+          "off": "22",
+          "on": "00",
+          "pairs": "1",
+          "first": "001101"
+        },
+        {
+          "off": "22",
+          "on": "02",
+          "pairs": "1",
+          "first": "000101"
+        }
+      ],
+      [
+        {
+          "off": "00",
+          "on": "02",
+          "pairs": "1",
+          "first": "001001"
+        },
+        {
+          "off": "00",
+          "on": "22",
+          "pairs": "2",
+          "first": "000000"
+        },
+        {
+          "off": "02",
+          "on": "22",
+          "pairs": "2",
+          "first": "000001"
+        },
+        {
+          "off": "11",
+          "on": "22",
+          "pairs": "2",
+          "first": "000100"
+        },
+        {
+          "off": "12",
+          "on": "00",
+          "pairs": "1",
+          "first": "001011"
+        },
+        {
+          "off": "22",
+          "on": "00",
+          "pairs": "2",
+          "first": "000010"
+        },
+        {
+          "off": "22",
+          "on": "11",
+          "pairs": "2",
+          "first": "000110"
+        },
+        {
+          "off": "22",
+          "on": "12",
+          "pairs": "1",
+          "first": "000011"
+        }
+      ],
+      [
+        {
+          "off": "00",
+          "on": "22",
+          "pairs": "3",
+          "first": "000000"
+        },
+        {
+          "off": "02",
+          "on": "00",
+          "pairs": "2",
+          "first": "000001"
+        },
+        {
+          "off": "11",
+          "on": "22",
+          "pairs": "2",
+          "first": "000100"
+        },
+        {
+          "off": "12",
+          "on": "00",
+          "pairs": "1",
+          "first": "010011"
+        },
+        {
+          "off": "22",
+          "on": "02",
+          "pairs": "1",
+          "first": "010001"
+        },
+        {
+          "off": "22",
+          "on": "12",
+          "pairs": "1",
+          "first": "000011"
+        }
+      ],
+      [
+        {
+          "off": "00",
+          "on": "11",
+          "pairs": "2",
+          "first": "000000"
+        },
+        {
+          "off": "00",
+          "on": "22",
+          "pairs": "1",
+          "first": "001001"
+        },
+        {
+          "off": "02",
+          "on": "22",
+          "pairs": "1",
+          "first": "000001"
+        },
+        {
+          "off": "11",
+          "on": "00",
+          "pairs": "2",
+          "first": "100000"
+        },
+        {
+          "off": "22",
+          "on": "00",
+          "pairs": "1",
+          "first": "101001"
+        },
+        {
+          "off": "22",
+          "on": "02",
+          "pairs": "1",
+          "first": "100001"
+        }
+      ],
+      [
+        {
+          "off": "00",
+          "on": "12",
+          "pairs": "1",
+          "first": "001001"
+        },
+        {
+          "off": "00",
+          "on": "22",
+          "pairs": "2",
+          "first": "000000"
+        },
+        {
+          "off": "02",
+          "on": "00",
+          "pairs": "1",
+          "first": "011001"
+        },
+        {
+          "off": "02",
+          "on": "22",
+          "pairs": "1",
+          "first": "000001"
+        },
+        {
+          "off": "11",
+          "on": "22",
+          "pairs": "2",
+          "first": "000100"
+        },
+        {
+          "off": "22",
+          "on": "00",
+          "pairs": "2",
+          "first": "010000"
+        },
+        {
+          "off": "22",
+          "on": "11",
+          "pairs": "2",
+          "first": "010100"
+        },
+        {
+          "off": "22",
+          "on": "12",
+          "pairs": "1",
+          "first": "010001"
+        }
+      ],
+      [
+        {
+          "off": "00",
+          "on": "02",
+          "pairs": "2",
+          "first": "000000"
+        },
+        {
+          "off": "00",
+          "on": "12",
+          "pairs": "1",
+          "first": "010010"
+        },
+        {
+          "off": "11",
+          "on": "22",
+          "pairs": "3",
+          "first": "000100"
+        },
+        {
+          "off": "22",
+          "on": "00",
+          "pairs": "3",
+          "first": "001000"
+        },
+        {
+          "off": "22",
+          "on": "02",
+          "pairs": "1",
+          "first": "011000"
+        },
+        {
+          "off": "22",
+          "on": "12",
+          "pairs": "1",
+          "first": "001010"
+        }
+      ]
+    ]
+  }
+}

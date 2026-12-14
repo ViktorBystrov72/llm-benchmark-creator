@@ -1,0 +1,44 @@
+{
+  "action": "Filter by scope and time. Group by the entire label set and select the winning row before aggregating.",
+  "adaptation": "The input contains fictional labels, times and observations. No monitoring service is contacted.",
+  "area": "Counter aliases",
+  "controls": "The starter fails the original checks and the variation. A trusted implementation passed both locally. No participant scores are included.",
+  "criteria": [
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Dropping nulls before selection resurrects 15.",
+      "expected": "The winning null removes the first series.",
+      "observation": "Follow the three rows for pod a without a zone.",
+      "quote": "At equal timestamps, prefer the suffixed counter name.",
+      "rule": "Precedence"
+    },
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "Grouping on pod alone loses the independent series with a zone.",
+      "expected": "The work total is 4 + 7 = 11.",
+      "observation": "Check the contribution from the lower time boundary.",
+      "quote": "The full set of labels identifies a series regardless of field order.",
+      "rule": "Series identity"
+    },
+    {
+      "basis_file": "FORMAT.md",
+      "case_file": "cases/01.md",
+      "counterexample": "A truthiness test collapses the two gauge results.",
+      "expected": "The idle value is 0 and absent is null.",
+      "observation": "Compare the values and their JSON types.",
+      "quote": "Preserve a sum of zero.",
+      "rule": "Zero versus absence"
+    }
+  ],
+  "difficulty": "Filtering, identity, precedence and deletion interact. A plausible implementation can perform the right operations in the wrong order.",
+  "evidence": "See the shipped example outputs, the worked reasoning in judge/reference.md and the independent variation in judge/cases/expected.json.",
+  "limitations": "Public teaching material with synthetic inputs. These cases cannot establish general correctness or measured difficulty.",
+  "method": "Run the handout checks in isolation. For the variation, compare one saved JSON result against judge/cases/expected.json using the published rules.",
+  "outcome": "All requested panels appear, including a numeric zero and a panel with no active series.",
+  "reference": "reference.md",
+  "request": "Combine historical and current metric names without double counting a series.",
+  "source": "Sanitized teaching edition of task 35. The original source record is omitted.",
+  "source_id": "lesson-T035"
+}

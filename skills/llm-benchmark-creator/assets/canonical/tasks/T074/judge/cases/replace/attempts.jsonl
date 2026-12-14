@@ -1,0 +1,11 @@
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 40000, "replica": "r1", "attempt": 2, "generation": 1, "status": 503, "samples": 7, "file": "captures/part-003.prom.gz"}
+{"uid": "batch", "path": "/metrics/executors/prometheus", "tick": 70000, "replica": "rNone", "attempt": 1, "generation": null, "status": 200, "samples": 8, "file": "captures/part-007.prom"}
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 40000, "replica": "r0", "attempt": 1, "generation": 0, "status": 200, "samples": 8, "file": "captures/part-002.prom"}
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 70000, "replica": "r0", "attempt": 1, "generation": 0, "status": 200, "samples": 8, "file": "captures/part-005.prom"}
+{"uid": "batch", "path": "/metrics/executors/prometheus", "tick": 10000, "replica": "rNone", "attempt": 1, "generation": null, "status": 200, "samples": 8, "file": "captures/part-001.prom"}
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 40000, "replica": "r1", "attempt": 1, "generation": 1, "status": 200, "samples": 7, "file": "captures/part-003.prom.gz"}
+{"uid": "batch", "path": "/metrics/executors/prometheus", "tick": 40000, "replica": "rNone", "attempt": 1, "generation": null, "status": 200, "samples": 8, "file": "captures/part-004.prom"}
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 10000, "replica": "r0", "attempt": 1, "generation": 0, "status": 200, "samples": 8, "file": "captures/part-000.prom"}
+{"uid": "batch", "path": "/metrics/executors/prometheus", "tick": 100000, "replica": "rNone", "attempt": 1, "generation": null, "status": 200, "samples": 8, "file": "captures/part-009.prom"}
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 70000, "replica": "r1", "attempt": 1, "generation": 1, "status": 200, "samples": 7, "file": "captures/part-006.prom.gz"}
+{"uid": "batch", "path": "/metrics/prometheus", "tick": 100000, "replica": "r1", "attempt": 1, "generation": 1, "status": 200, "samples": 7, "file": "captures/part-008.prom.gz"}
